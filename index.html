@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#090b16" />
+  <title>NEON RALLY — 3D Pong</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="cabinet">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Neon Rally home"><span class="brand-mark">N</span> NEON<span class="brand-dim">RALLY</span></a>
+      <div class="edition"><span class="live-dot"></span> LOCAL MULTIPLAYER <span class="edition-divider">/</span> 1996</div>
+      <div class="sound-status"><span class="sound-bars"><i></i><i></i><i></i></span> ARCADE MODE</div>
+    </header>
+
+    <section class="game-shell" aria-label="Neon Rally game">
+      <div class="hud">
+        <div class="player-label player-one"><span class="player-dot"></span><span><small>PLAYER 01</small><b>BLUE SHIFT</b></span></div>
+        <div class="scoreboard" aria-live="polite"><span id="score-one">00</span><i>:</i><span id="score-two">00</span></div>
+        <div class="player-label player-two"><span><small>PLAYER 02</small><b>HOT PINK</b></span><span class="player-dot"></span></div>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="game" aria-label="Pong game arena. Player one uses W and S; player two uses the up and down arrow keys."></canvas>
+        <div class="scanlines" aria-hidden="true"></div>
+        <div class="corner corner-tl"></div><div class="corner corner-tr"></div>
+        <div class="corner corner-bl"></div><div class="corner corner-br"></div>
+        <div id="overlay" class="overlay">
+          <div class="overlay-card">
+            <div class="eyebrow"><span>◆</span> TWO PLAYERS · ONE SCREEN</div>
+            <h1>NEON<br><em>RALLY</em></h1>
+            <p>THE FUTURE OF THE PAST.</p>
+            <button id="start-button" type="button"><span>▶</span> START GAME</button>
+            <div class="overlay-hint">FIRST TO 7 WINS</div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="game-footer">
+        <div class="control"><span class="keycap">W</span><span class="keycap">S</span><span class="control-label"><b>PLAYER 01</b> MOVE</span></div>
+        <div class="center-note"><span class="center-dash"></span> HEAD-TO-HEAD <span class="center-dash"></span></div>
+        <div class="control control-right"><span class="control-label"><b>PLAYER 02</b> MOVE</span><span class="keycap arrow">↑</span><span class="keycap arrow">↓</span></div>
+      </footer>
+    </section>
+
+    <div class="bottom-row"><span>© 1996 NEON RALLY INTERACTIVE</span><span>NO SAVE DATA · JUST SKILL</span><span>INSERT COIN <b>◆ ◆</b></span></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
